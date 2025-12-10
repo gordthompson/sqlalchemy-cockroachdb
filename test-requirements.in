@@ -12,4 +12,4 @@ more-itertools==11.1.0
 psycopg
 psycopg2
 pytest
-sqlalchemy>=2.0.47,<2.1
+sqlalchemy[asyncio]~=2.1

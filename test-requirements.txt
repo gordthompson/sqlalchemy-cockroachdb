@@ -16,7 +16,7 @@ mock==5.2.0
     # via -r test-requirements.in
 more-itertools==11.1.0
     # via -r test-requirements.in
-packaging==26.4
+packaging==26.3
     # via pytest
 pluggy==1.7.0
     # via pytest
@@ -28,7 +28,7 @@ pygments==2.21.0
     # via pytest
 pytest==9.2.0
     # via -r test-requirements.in
-sqlalchemy==2.0.59
+sqlalchemy[asyncio]==2.1.9
     # via
     #   -r test-requirements.in
     #   alembic
