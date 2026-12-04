@@ -28,7 +28,7 @@ pygments==2.21.0
     # via pytest
 pytest==9.2.0
     # via -r test-requirements.in
-sqlalchemy==2.0.58
+sqlalchemy==2.0.59
     # via
     #   -r test-requirements.in
     #   alembic
